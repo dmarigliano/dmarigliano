@@ -61,7 +61,7 @@ How small and medium-sized businesses can use AI to empower their teams, improve
 
 What will change, what will remain valuable, and how to build your next professional advantage. An exploration of how AI is transforming work, which skills are becoming more relevant, and how to prepare for new career opportunities.
 
-English and Portuguese editions.
+**[English Edition on Amazon](https://www.amazon.com/dp/B0HPPHYMFZ)** · **[Portuguese Edition on Amazon](https://www.amazon.com.br/dp/B0HPP5XT75)**
 
 ## 🛠️ My GitHub Journey
 
