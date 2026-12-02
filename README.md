@@ -16,23 +16,60 @@ Também participo da comunidade Lovable como Ambassador e Industry Lead em São 
 
 ## 🚀 Projetos em destaque
 
-| Projeto | O que você encontra |
-| --- | --- |
-| **[Super Router](https://github.com/dmarigliano/super-router)** | Projeto de código aberto para orquestração local de agentes de IA, com planejamento, roteamento e verificação de tarefas. |
-| **[\[AI\]dvisors](https://aidvisors.xyz/)** | Consultoria de aplicação estratégica de inteligência artificial para empresas. |
-| **[Sofia Sales](https://www.sofiasales.com/)** | Plataforma comercial agêntica multicanal, com seis agentes especializados em pesquisa e inteligência comercial (BRD), prospecção ativa (Outbound SDR), atendimento e qualificação (Inbound SDR), follow-up, apoio a vendedores (Sales Copilot) e e-commerce (Commerce). Integra pesquisa de mercado, conversas, qualificação de leads e agendamento de reuniões em uma operação comercial orientada por IA. |
+### [Super Router](https://github.com/dmarigliano/super-router) | Open source · AI Engineering
+
+Motor de orquestração local de agentes de IA, independente de provedor, desenvolvido para transformar objetivos em planos de execução verificáveis. Decompõe tarefas, identifica dependências e seleciona combinações de modelos, níveis de esforço, agentes e skills, considerando requisitos de qualidade, segurança e custo previsto.
+
+- Integração com Claude Code e OpenAI Codex, com adaptadores opcionais de API.
+- Planejamento, roteamento por custo e qualidade, limites de orçamento, fallback e verificação de resultados.
+- Memória local progressiva, telemetria com redação de dados sensíveis e pontos de aprovação humana.
+- Projeto de código aberto sob licença MIT, com foco em engenharia de IA e no custo por tarefa aceita.
+
+**[Repositório](https://github.com/dmarigliano/super-router)** · [Arquitetura](https://github.com/dmarigliano/super-router/blob/main/docs/ARCHITECTURE.md) · [Releases](https://github.com/dmarigliano/super-router/releases)
+
+### [Sofia Sales](https://www.sofiasales.com/) | Agentic Commercial Platform
+
+Plataforma comercial agêntica multicanal, com seis agentes especializados em pesquisa e inteligência comercial (BRD), prospecção ativa (Outbound SDR), atendimento e qualificação (Inbound SDR), follow-up, apoio a vendedores (Sales Copilot) e e-commerce (Commerce). Integra pesquisa de mercado, conversas, qualificação de leads e agendamento de reuniões em uma operação comercial orientada por IA. |
+
+**[Conheça a plataforma](https://www.sofiasales.com/)**
+
+### [\[AI\]dvisors](https://aidvisors.xyz/) | AI Transformation · Cybersecurity
+
+Consultoria de transformação empresarial com inteligência artificial, que conecta estratégia de negócios, tecnologia e execução. Sua proposta é apoiar empresas na adoção prática de IA por meio de uma jornada de transformação de 90 dias, além de serviços de cibersegurança.
+
+- Estratégia e aplicação de IA em processos e operações.
+- Automação inteligente e transformação de negócios.
+- Cibersegurança e testes de intrusão (pentest) em ambientes autorizados pelos clientes.
+
+**[Conheça a consultoria](https://aidvisors.xyz/)**
+
+## 📚 Livros
+
+Escrevo sobre a aplicação prática da inteligência artificial nos negócios e sobre as transformações que ela provoca no mundo do trabalho.
+
+### Equipes Enxutas, Grandes Empresas | Small Team, Bigger Business
+
+Como aplicar IA em pequenas e médias empresas para potencializar pessoas, ganhar eficiência e crescer. Apresenta um método de cinco etapas (Mapear, Adequar, Testar, Medir e Decidir), acompanhado de um roteiro de 90 dias para transformar experimentos em decisões de negócios.
+
+**[Edição em português na Amazon](https://www.amazon.com.br/dp/B0HM23DBDW)** · **[English edition on Amazon](https://www.amazon.com/dp/B0HM2D79RR)**
+
+### Quais empregos a IA vai substituir? | What Jobs Will AI Replace?
+
+O que vai mudar, o que terá valor e como construir sua próxima vantagem profissional. Uma reflexão sobre a transformação do trabalho pela IA, as competências que ganham relevância e a preparação para novas oportunidades profissionais.
+
+Edições em português e inglês.
 
 ## 🛠️ Minha evolução no GitHub
 
 Minha atuação parte dos negócios, e construir também faz parte dela. Uso o GitHub para transformar problemas reais em protótipos, automações e projetos de código aberto, combinando visão de produto, experimentação e desenvolvimento com apoio de IA.
 
-O **[Super Router](https://github.com/dmarigliano/super-router)** é um exemplo desse caminho: aplicar um olhar de negócios — custo, qualidade e execução — à orquestração de agentes de IA. Aqui compartilho o que construo e aprendo ao longo desse processo.
+Aqui compartilho o que construo e aprendo na interseção entre estratégia, engenharia de software e inteligência artificial, com atenção à qualidade, segurança e eficiência das soluções.
 
 **[Explore meus repositórios públicos](https://github.com/dmarigliano?tab=repositories&type=public)** e acompanhe a evolução dos projetos pelo histórico de alterações e pelas versões publicadas.
 
 ## 🎙️ Conteúdo e publicações
 
-**[Deal Rockstars](https://open.spotify.com/show/4ZPpW8L15rcdHwkeI9zyI1)** é meu podcast sobre negócios, vendas, negociação e estratégia. Também sou autor de um livro publicado na Amazon.
+**[Deal Rockstars](https://open.spotify.com/show/4ZPpW8L15rcdHwkeI9zyI1)** é meu podcast sobre negócios, vendas, negociação e estratégia.
 
 Alguns conteúdos para conhecer meu trabalho:
 
