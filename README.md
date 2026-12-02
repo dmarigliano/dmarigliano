@@ -1,92 +1,96 @@
-# Olá, eu sou Daniel Marigliano 👋
+# Hi, I'm Daniel Marigliano 👋
 
-**Executivo de tecnologia · Empreendedor · IA aplicada a negócios**
+**Technology Executive · Entrepreneur · AI for Business**
 
-Conecto tecnologia, estratégia e execução para criar produtos, melhorar operações e desenvolver negócios.
+I bring technology, strategy, and execution together to build products, improve operations, and grow businesses.
 
-[LinkedIn](https://www.linkedin.com/in/danielmarigliano/) · [Site pessoal](https://danielmarigliano.com/) · [Podcast no Spotify](https://open.spotify.com/show/4ZPpW8L15rcdHwkeI9zyI1)
+[LinkedIn](https://www.linkedin.com/in/danielmarigliano/) · [Personal Website](https://danielmarigliano.com/) · [Podcast on Spotify](https://open.spotify.com/show/4ZPpW8L15rcdHwkeI9zyI1)
 
-## Sobre mim
+## About Me
 
-Minha trajetória reúne liderança corporativa, criação de empresas e investimento em startups. Fundei e vendi quatro empresas, participei da aceleração de mais de 50 startups e investi em mais de 20 negócios.
+My career spans corporate leadership, entrepreneurship, and startup investing. I have founded and sold four companies, contributed to the acceleration of more than 50 startups, and invested in over 20 businesses.
 
-Hoje, meu foco está na aplicação de inteligência artificial a desafios de produtividade, operações e crescimento. Uso ferramentas como Lovable, Codex e GitHub para transformar ideias em produtos e experimentar novas formas de construir software.
+Today, my focus is on applying artificial intelligence to productivity, operations, and business growth. I use tools such as Lovable, Codex, and GitHub to turn ideas into products and explore new ways of building software.
 
-Também participo da comunidade Lovable como Ambassador e City Lead em São Paulo.
+I am also part of the Lovable community as an Ambassador and City Lead in São Paulo.
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
-### [Super Router](https://github.com/dmarigliano/super-router) | Open source · AI Engineering
+### [Super Router](https://github.com/dmarigliano/super-router) | Open Source · AI Engineering
 
-Motor de orquestração local de agentes de IA, independente de provedor, desenvolvido para transformar objetivos em planos de execução verificáveis. Decompõe tarefas, identifica dependências e seleciona combinações de modelos, níveis de esforço, agentes e skills, considerando requisitos de qualidade, segurança e custo previsto.
+A local-first, provider-agnostic AI agent orchestration engine designed to turn objectives into verifiable execution plans. It breaks down tasks, identifies dependencies, and selects combinations of models, reasoning effort levels, agents, and skills based on quality and security requirements and estimated costs.
 
-- Integração com Claude Code e OpenAI Codex, com adaptadores opcionais de API.
-- Planejamento, roteamento por custo e qualidade, limites de orçamento, fallback e verificação de resultados.
-- Memória local progressiva, telemetria com redação de dados sensíveis e pontos de aprovação humana.
-- Projeto de código aberto sob licença MIT, com foco em engenharia de IA e no custo por tarefa aceita.
+- Integration with Claude Code and OpenAI Codex, with optional API adapters.
+- Execution planning, cost- and quality-aware routing, budget limits, fallback strategies, and result verification.
+- Progressive local memory, redacted telemetry, and human approval gates.
+- Open source under the MIT license, with a focus on AI engineering and cost per accepted task.
 
-**[Repositório](https://github.com/dmarigliano/super-router)** · [Arquitetura](https://github.com/dmarigliano/super-router/blob/main/docs/ARCHITECTURE.md) · [Releases](https://github.com/dmarigliano/super-router/releases)
+**[Repository](https://github.com/dmarigliano/super-router)** · [Architecture](https://github.com/dmarigliano/super-router/blob/main/docs/ARCHITECTURE.md) · [Releases](https://github.com/dmarigliano/super-router/releases)
 
 ### [Sofia Sales](https://www.sofiasales.com/) | Agentic Commercial Platform
 
-Plataforma comercial agêntica multicanal, com seis agentes especializados em pesquisa e inteligência comercial (BRD), prospecção ativa (Outbound SDR), atendimento e qualificação (Inbound SDR), follow-up, apoio a vendedores (Sales Copilot) e e-commerce (Commerce). Integra pesquisa de mercado, conversas, qualificação de leads e agendamento de reuniões em uma operação comercial orientada por IA. |
+A multichannel, agentic sales platform powered by six specialized AI agents covering business research and intelligence (BRD), outbound prospecting (Outbound SDR), inbound engagement and qualification (Inbound SDR), follow-ups, sales team assistance (Sales Copilot), and e-commerce (Commerce). It brings together market research, conversations, lead qualification, and meeting scheduling into an AI-driven sales operation.
 
-**[Conheça a plataforma](https://www.sofiasales.com/)**
+**[Explore the Platform](https://www.sofiasales.com/)**
 
 ### [\[AI\]dvisors](https://aidvisors.xyz/) | AI Transformation · Cybersecurity
 
-Consultoria de transformação empresarial com inteligência artificial, que conecta estratégia de negócios, tecnologia e execução. Sua proposta é apoiar empresas na adoção prática de IA por meio de uma jornada de transformação de 90 dias, além de serviços de cibersegurança.
+An AI-powered business transformation consultancy that connects business strategy, technology, and execution. It helps companies adopt AI in practice through a 90-day transformation journey and also provides cybersecurity services.
 
-- Estratégia e aplicação de IA em processos e operações.
-- Automação inteligente e transformação de negócios.
-- Cibersegurança e testes de intrusão (pentest) em ambientes autorizados pelos clientes.
+- AI strategy and implementation across business processes and operations.
+- Intelligent automation and business transformation.
+- Cybersecurity and penetration testing (pentesting) in client-authorized environments.
 
-**[Conheça a consultoria](https://aidvisors.xyz/)**
+**[Explore the Consultancy](https://aidvisors.xyz/)**
 
-## 📚 Livros
+## 📚 Books
 
-Escrevo sobre a aplicação prática da inteligência artificial nos negócios e sobre as transformações que ela provoca no mundo do trabalho.
+I write about the practical application of artificial intelligence in business and its impact on the world of work.
 
-### Equipes Enxutas, Grandes Empresas | Small Team, Bigger Business
+### Small Team, Bigger Business
 
-Como aplicar IA em pequenas e médias empresas para potencializar pessoas, ganhar eficiência e crescer. Apresenta um método de cinco etapas (Mapear, Adequar, Testar, Medir e Decidir), acompanhado de um roteiro de 90 dias para transformar experimentos em decisões de negócios.
+*Portuguese edition: Equipes Enxutas, Grandes Empresas*
 
-**[Edição em português na Amazon](https://www.amazon.com.br/dp/B0HM23DBDW)** · **[English edition on Amazon](https://www.amazon.com/dp/B0HM2D79RR)**
+How small and medium-sized businesses can use AI to empower their teams, improve efficiency, and drive growth. The book presents a five-step methodology (Map, Adapt, Test, Measure, and Decide), alongside a 90-day roadmap for turning experiments into business decisions.
 
-### Quais empregos a IA vai substituir? | What Jobs Will AI Replace?
+**[English Edition on Amazon](https://www.amazon.com/dp/B0HM2D79RR)** · **[Portuguese Edition on Amazon](https://www.amazon.com.br/dp/B0HM23DBDW)**
 
-O que vai mudar, o que terá valor e como construir sua próxima vantagem profissional. Uma reflexão sobre a transformação do trabalho pela IA, as competências que ganham relevância e a preparação para novas oportunidades profissionais.
+### What Jobs Will AI Replace?
 
-Edições em português e inglês.
+*Portuguese edition: Quais empregos a IA vai substituir?*
 
-## 🛠️ Minha evolução no GitHub
+What will change, what will remain valuable, and how to build your next professional advantage. An exploration of how AI is transforming work, which skills are becoming more relevant, and how to prepare for new career opportunities.
 
-Minha atuação parte dos negócios, e construir também faz parte dela. Uso o GitHub para transformar problemas reais em protótipos, automações e projetos de código aberto, combinando visão de produto, experimentação e desenvolvimento com apoio de IA.
+English and Portuguese editions.
 
-Aqui compartilho o que construo e aprendo na interseção entre estratégia, engenharia de software e inteligência artificial, com atenção à qualidade, segurança e eficiência das soluções.
+## 🛠️ My GitHub Journey
 
-**[Explore meus repositórios públicos](https://github.com/dmarigliano?tab=repositories&type=public)** e acompanhe a evolução dos projetos pelo histórico de alterações e pelas versões publicadas.
+My background is in business, and building products is an integral part of my work. I use GitHub to turn real-world problems into prototypes, automations, and open-source projects, combining product vision, experimentation, and AI-assisted development.
 
-## 🎙️ Conteúdo e publicações
+Here, I share what I build and learn at the intersection of strategy, software engineering, and artificial intelligence, with a focus on quality, security, and efficiency.
 
-**[Deal Rockstars](https://open.spotify.com/show/4ZPpW8L15rcdHwkeI9zyI1)** é meu podcast sobre negócios, vendas, negociação e estratégia.
+**[Explore My Public Repositories](https://github.com/dmarigliano?tab=repositories&type=public)** and follow the evolution of my projects through their commit history and releases.
 
-Alguns conteúdos para conhecer meu trabalho:
+## 🎙️ Media & Publications
 
-- **Artigo de minha autoria · Administradores:** [Além do networking: conexões genuínas que impulsionam a inovação corporativa](https://www.administradores.com.br/artigos/alem-do-networking-conexoes-genuinas-que-impulsionam-a-inovacao-corporativa).
-- **Participação como fonte · Forbes:** [Temporada de balanços: o que você precisa saber sobre as empresas que investe?](https://forbes.com.br/forbes-money/2024/05/temporada-de-balancos-o-que-voce-precisa-saber-sobre-as-empresas-que-investe/).
-- **Participação como fonte · InvestNews:** [“Unicórnios” brasileiros passam por ajuste, mas bom momento não chegou ao fim](https://investnews.com.br/negocios/momento-e-de-ajuste-para-unicornios-e-potencial-nao-muda-dizem-especialistas/).
+**[Deal Rockstars](https://open.spotify.com/show/4ZPpW8L15rcdHwkeI9zyI1)** is my podcast about business, sales, negotiation, and strategy.
 
-## 🌱 Aprendizado e experimentação
+Explore some of my work and media contributions:
 
-- IA aplicada, agentes e automação de processos.
-- AIOps e MLOps, com foco em eficiência.
-- Desenvolvimento de produtos com apoio de IA.
-- MBA Executivo em Liderança e Gestão na USP — em andamento.
-- Especialização em Engenharia de AI e MLOps na PUC Minas — em andamento.
+- **Authored article · Administradores:** [Beyond Networking: Genuine Connections That Drive Corporate Innovation](https://www.administradores.com.br/artigos/alem-do-networking-conexoes-genuinas-que-impulsionam-a-inovacao-corporativa).
+- **Expert commentary · Forbes:** [Earnings Season: What You Need to Know About the Companies You Invest In](https://forbes.com.br/forbes-money/2024/05/temporada-de-balancos-o-que-voce-precisa-saber-sobre-as-empresas-que-investe/).
+- **Expert commentary · InvestNews:** [Brazilian Unicorns Face a Market Correction, but the Outlook Remains Positive](https://investnews.com.br/negocios/momento-e-de-ajuste-para-unicornios-e-potencial-nao-muda-dizem-especialistas/).
 
-## 🤝 Vamos conversar
+## 🌱 Learning & Experimentation
 
-Tecnologia, produtos, startups, parcerias e novos negócios fazem parte do meu dia a dia.
+- Applied AI, AI agents, and process automation.
+- AIOps and MLOps, with a focus on efficiency.
+- AI-assisted product development.
+- Executive MBA in Leadership and Management at the University of São Paulo (USP), in progress.
+- Postgraduate specialization in AI Engineering and MLOps at PUC Minas, in progress.
 
-**[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/danielmarigliano/)** ou conheça meus projetos em **[danielmarigliano.com](https://danielmarigliano.com/)**.
+## 🤝 Let's Connect
+
+Technology, products, startups, partnerships, and new business opportunities are part of my everyday work.
+
+**[Connect with Me on LinkedIn](https://www.linkedin.com/in/danielmarigliano/)** or explore my projects at **[danielmarigliano.com](https://danielmarigliano.com/)**.
