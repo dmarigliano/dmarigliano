@@ -12,7 +12,7 @@ Minha trajetória reúne liderança corporativa, criação de empresas e investi
 
 Hoje, meu foco está na aplicação de inteligência artificial a desafios de produtividade, operações e crescimento. Uso ferramentas como Lovable, Codex e GitHub para transformar ideias em produtos e experimentar novas formas de construir software.
 
-Também participo da comunidade Lovable como Ambassador e Industry Lead em São Paulo.
+Também participo da comunidade Lovable como Ambassador e City Lead em São Paulo.
 
 ## 🚀 Projetos em destaque
 
