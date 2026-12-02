@@ -20,7 +20,7 @@ Também participo da comunidade Lovable como Ambassador e Industry Lead em São 
 | --- | --- |
 | **[Super Router](https://github.com/dmarigliano/super-router)** | Projeto de código aberto para orquestração local de agentes de IA, com planejamento, roteamento e verificação de tarefas. |
 | **[\[AI\]dvisors](https://aidvisors.xyz/)** | Consultoria de aplicação estratégica de inteligência artificial para empresas. |
-| **[Sofia Sales Chat](https://sofiasales.com/)** | Plataforma de vendas e atendimento no WhatsApp, com IA, automação e colaboração entre equipes. |
+| **[Sofia Sales](https://www.sofiasales.com/)** | Plataforma comercial agêntica multicanal, com seis agentes especializados em pesquisa e inteligência comercial (BRD), prospecção ativa (Outbound SDR), atendimento e qualificação (Inbound SDR), follow-up, apoio a vendedores (Sales Copilot) e e-commerce (Commerce). Integra pesquisa de mercado, conversas, qualificação de leads e agendamento de reuniões em uma operação comercial orientada por IA. |
 
 ## 🛠️ Minha evolução no GitHub
 
